@@ -1,6 +1,6 @@
 "use client"
 
-import { useConnection, useWallet } from "@solana/wallet-adapter-react"
+import {  useWallet } from "@solana/wallet-adapter-react"
 import { Connection, LAMPORTS_PER_SOL } from "@solana/web3.js"
 import { useState } from "react"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "./ui/card"

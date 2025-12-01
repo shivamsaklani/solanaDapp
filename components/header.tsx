@@ -1,10 +1,10 @@
 "use client"
 
-import { WalletMultiButton } from "@solana/wallet-adapter-react-ui"
 import Link  from "next/link"
 import { Button } from "./ui/button"
 import { Wallet, Coins, Send, Droplets, BarChart3 } from "lucide-react"
 import { usePathname } from "next/navigation"
+import { WalletButton } from "./WalletButton"
 
 export function Header() {
   const location = usePathname();
@@ -45,8 +45,9 @@ export function Header() {
           </div>
 
           <div className="flex items-center space-x-4">
-            <WalletMultiButton className="!bg-primary hover:!bg-primary/90 !text-primary-foreground !rounded-lg !px-4 !py-2 !text-sm !font-medium !transition-colors" />
-          </div>
+            <WalletButton
+          className="!bg-primary hover:!bg-primary/90 !text-white !rounded-lg !px-4 !py-2 !text-sm !font-medium !transition"
+        />       </div>
         </div>
       </div>
     </header>
